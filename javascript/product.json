@@ -1,0 +1,160 @@
+[
+    {
+        "id": 1,
+        "name": "Pair Wolf",
+        "tag": [
+            "roundneck", "top","T-shirt"
+        ],
+        "category": "Unisex",
+        "price": 120000,
+        "images": [
+            "image/products/pair wolf.jpg","image/products/pair wolf 2.jpg","image/products/pair wolf 3.jpg"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Jesus saves",
+        "tag": [
+            "roundneck", "top","T-shirt"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/jesus loves you 1.jpg","image/products/jesus loves you 2.jpg","image/products/jesus loves you 3.jpg","image/products/jesus loves you 4.jpg"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Planet Eclipse",
+        "tag": [
+            "roundneck", "top","T-shirt"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/planet eclipse 1.jpg","image/products/planet eclipse 2.jpg","image/products/planet eclipse 3.jpg","image/products/planet eclipse 4.jpg"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Urban Jorts",
+        "tag": [
+            "jort", "bottom"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/urban jorts 1.jpg","image/products/urban jorts 2.jpg","image/products/urban jorts 3.jpg",
+            "image/products/urban jorts 4.jpg"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Cassandria Tennis",
+        "tag": [
+            "crop-top", "top"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/Cassandria tennis 1.jpg","image/products/Cassandria tennis 2.jpg",
+            "image/products/Cassandria tennis 3.jpg","image/products/Cassandria tennis 4.jpg"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "WILD GUT EMBRIODERED JORTS",
+        "tag": [
+            "jort", "bottom"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/WILD GUT EMBRIODERED JORTS.jpg"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Beach-stream Addiction",
+        "tag": [
+            "roundneck", "top"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/beach-stream addiction.jpg","image/products/beach-stream addiction 2.jpg","image/products/beach-stream addiction 3.jpg","image/products/beach-stream addiction 4.jpg"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "St-sauce bay-button ",
+        "tag": [
+            "sweatshirt", "top"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/St-sauce bay-button 1.jpg","image/products/St-sauce bay-button 2.jpg","image/products/St-sauce bay-button 3.jpg"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "omi aro zip through",
+        "tag": [
+            "hoodie", "top"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/St-sauce bay-button 1.jpg","image/products/St-sauce bay-button 2.jpg","image/products/St-sauce bay-button 3.jpg"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "memento-mori",
+        "tag": [
+            "hoodie", "top"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/memento-mori 1.jpg","image/products/memento-mori 2.jpg","image/products/memento-mori 3.jpg"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "PCY jersey ",
+        "tag": [
+            "Jersey", "top"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/pcy-jersey 1.jpg","image/products/pcy-jersey 2.jpg","image/products/pcy-jersey 3.jpg"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "PCY TRACK JOGGERS",
+        "tag": [
+            "pant", "bottom"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/pcy-jersey 1.jpg","image/products/pcy-jersey 2.jpg","image/products/pcy-jersey 3.jpg"
+        ]
+    },
+    {
+        "id": 13,
+        "name": "RASH CUT DENIM PANTS",
+        "tag": [
+            "pant", "bottom"
+        ],
+        "category": "unisex",
+        "price": 120000,
+        "images": [
+            "image/products/pcy-jersey 1.jpg","image/products/pcy-jersey 2.jpg","image/products/pcy-jersey 3.jpg"
+        ]
+    }
+]
